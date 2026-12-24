@@ -1,0 +1,91 @@
+
+.faculty {
+    width: 90%;
+    margin: 40px auto;
+    text-align: center;
+}
+
+h1 {
+    border-top: 2px solid red;
+    padding-top: 10px;
+    font-size: 30px;
+}
+
+.faculty p {
+    font-size: 10px;
+    color: gray;
+}
+
+.faculty-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 50px;
+}
+
+.faculty-card {
+    width: 190px;
+    background-color: white;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 3px 8px white;
+}
+
+.faculty-card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 5px solid white;
+}
+
+.faculty-card h3 {
+    font-size: 14px;
+    color: #333;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 12px;
+}
+
+.social-icons a {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    color: white;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.social-icons a:nth-child(1) {
+    background-color: blue;
+}
+
+.social-icons a:nth-child(2) {
+    background-color: skyblue;
+}
+
+.social-icons a:nth-child(3) {
+    background-color: deeppink;
+}
+
+button {
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    padding: 7px 18px;
+    margin-top: 8px;
+}
+
+button:hover {
+    background-color: gray;
+}
